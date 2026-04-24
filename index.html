@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Master - Dimag Lagao!</title>
+    <meta name="description" content="Ek mazedar math game jaha aapko har bar naye saval milenge.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1 id="main-title">Math Master</h1>
+            <p>Saval ka sahi javab de aur aage badhe!</p>
+        </header>
+
+        <section class="quiz-card" id="quiz-card">
+            <div class="score-board">
+                <span id="score-label">Score: <span id="score-value">0</span></span>
+            </div>
+
+            <div class="question-container">
+                <div id="question-text">Puch raha hai...</div>
+            </div>
+
+            <div class="input-container">
+                <input type="number" id="answer-input" placeholder="Javab likho..." autocomplete="off">
+                <button id="submit-btn">Check</button>
+            </div>
+
+            <div id="feedback" class="feedback"></div>
+        </section>
+
+        <button id="restart-btn" class="hidden">Phir se shuru karein</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
